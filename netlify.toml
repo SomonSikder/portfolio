@@ -1,3 +1,3 @@
 [build]
-  command = "echo Static researcher website - no build step"
-  publish = "."
+  command = "mkdir -p build && cp index.html build/index.html"
+  publish = "build"
