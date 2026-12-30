@@ -1,9 +1,10 @@
-# Getting Started with Create React App
+# Mohammad Somon Sikder
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Personal academic researcher website for Mohammad Somon Sikder, MS in Computer Science student and AI & Cyber Security researcher at Pacific States University, Los Angeles.
 
-## Available Scripts
+Live site: https://somonsikder.netlify.app/
+Google Scholar: https://scholar.google.com/citations?user=ejviBUgAAAAJ&hl=en
+LinkedIn: https://www.linkedin.com/in/mohammad-somon-sikder-526984135/
+GitHub: https://github.com/SomonSikder
 
-In the project directory, you can run:
-
-### `npm start`
+This repository now contains a static website. Netlify publishes the repository root using netlify.toml.
